@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arsya & Yudha — Wedding Invitation</title>
+<meta name="description" content="The Wedding of Arsya Khania Putri & Yudha Trio Al Hadidd">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --ivory:#f7f1e5;
+  --cream:#fffaf0;
+  --sage:#75836b;
+  --green:#263f34;
+  --wine:#6b2735;
+  --brown:#735846;
+  --gold:#b89b68;
+  --ink:#302a27
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--ivory);
+  color:var(--ink);
+  font-family:Montserrat,sans-serif;
+  font-weight:300
+}
+body.lock{overflow:hidden}
+
+h1,h2,h3,.serif{font-family:"Cormorant Garamond",serif}
+.serif{font-size:28px}
+section{padding:90px 20px}
+.wrap{max-width:1000px;margin:auto}
+
+.cover{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(circle at 15% 20%,#fff 0,transparent 30%),
+    radial-gradient(circle at 85% 80%,#dfe7da 0,transparent 35%),
+    var(--ivory)
+}
+
+.cover:before,.cover:after{
+  content:"";
+  position:absolute;
+  width:420px;
+  height:420px;
+  border:1px solid rgba(107,39,53,.18);
+  border-radius:50%;
+  transform:rotate(25deg)
+}
+
+.cover:before{left:-260px;top:-140px}
+.cover:after{right:-270px;bottom:-180px;transform:rotate(-25deg)}
+
+.cover-card{
+  z-index:2;
+  width:min(760px,92%);
+  padding:58px 25px;
+  border:1px solid rgba(184,155,104,.5);
+  background:rgba(255,250,240,.38);
+  backdrop-filter:blur(2px)
+}
+
+.eyebrow,.label,.small{
+  font-size:10px;
+  letter-spacing:4px;
+  text-transform:uppercase
+}
+
+.eyebrow,.small{color:var(--wine)}
+
+.cover h1{
+  font-size:clamp(62px,12vw,112px);
+  line-height:.8;
+  margin:28px 0 18px;
+  color:var(--green);
+  font-weight:500
+}
+
+.amp{color:var(--wine);font-size:.55em}
+.cover-date{font-size:12px;letter-spacing:3px}
+
+.open-btn,.btn{
+  display:inline-block;
+  margin-top:30px;
+  padding:14px 27px;
+  border:1px solid var(--wine);
+  color:var(--wine);
+  text-decoration:none;
+  text-transform:uppercase;
+  letter-spacing:2px;
+  font-size:10px;
+  background:transparent;
+  cursor:pointer
+}
+
+.open-btn:hover,.btn:hover{background:var(--wine);color:white}
+
+.music{
+  position:fixed;
+  right:18px;
+  bottom:18px;
+  z-index:30;
+  width:45px;
+  height:45px;
+  border:1px solid var(--gold);
+  border-radius:50%;
+  background:var(--cream);
+  color:var(--wine);
+  cursor:pointer
+}
+
+.music.spin{animation:spin 3s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.flower{
+  position:absolute;
+  opacity:.5;
+  pointer-events:none;
+  font-size:38px;
+  animation:float 7s ease-in-out infinite
+}
+
+@keyframes float{
+  0%,100%{transform:translateY(0) rotate(0)}
+  50%{transform:translateY(-18px) rotate(8deg)}
+}
+
+.f1{left:7%;top:18%}
+.f2{right:8%;top:30%;animation-delay:1s}
+.f3{left:10%;bottom:15%;animation-delay:2s}
+.f4{right:10%;bottom:12%;animation-delay:3s}
+
+.title{text-align:center;margin-bottom:45px}
+.title h2{
+  font-size:52px;
+  color:var(--green);
+  font-weight:500;
+  margin:8px 0
+}
+
+.quote{
+  text-align:center;
+  max-width:680px;
+  margin:auto;
+  font-family:"Cormorant Garamond";
+  font-size:28px;
+  line-height:1.45;
+  color:var(--brown)
+}
+
+.story{
+  text-align:center;
+  max-width:720px;
+  margin:25px auto;
+  line-height:1.9;
+  font-size:13px
+}
+
+.couple{text-align:center}
+.couple-name{
+  font-family:"Cormorant Garamond";
+  font-size:43px;
+  color:var(--wine);
+  margin:5px
+}
+
+.couple-role{
+  font-size:9px;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  color:var(--sage)
+}
+
+.event-grid,.gift,.parents{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:22px
+}
+
+.event,.bank{
+  padding:35px;
+  text-align:center;
+  border:1px solid rgba(184,155,104,.5);
+  background:rgba(255,250,240,.55)
+}
+
+.event h3,.bank h3{
+  font-size:32px;
+  color:var(--wine);
+  margin:7px 0 14px
+}
+
+.event p,.bank p{
+  font-size:13px;
+  line-height:1.9
+}
+
+.map-btn{
+  color:var(--wine);
+  text-decoration:none;
+  border-bottom:1px solid var(--wine);
+  font-size:10px;
+  letter-spacing:2px;
+  text-transform:uppercase
+}
+
+.parents-section{
+  background:var(--green);
+  color:var(--ivory)
+}
+
+.parents-section .title h2,
+.parents-section .small{color:var(--ivory)}
+
+.parent-box{
+  padding:30px;
+  text-align:center;
+  border:1px solid rgba(247,241,229,.2)
+}
+
+.parent-box h3{
+  font-size:32px;
+  color:#eee2cc;
+  margin:8px 0 15px
+}
+
+.parent-box p{font-size:13px;line-height:1.9}
+
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px
+}
+
+.photo{
+  aspect-ratio:4/5;
+  background:#e9e0cf;
+  border:1px dashed rgba(107,39,53,.35);
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:var(--brown);
+  font-size:10px;
+  letter-spacing:1px
+}
+
+.photo img{
+  width:100%;
+  height:100%;
+  object-fit:cover
+}
+
+.countdown{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:12px;
+  max-width:720px;
+  margin:auto
+}
+
+.time{
+  padding:24px 8px;
+  border:1px solid rgba(184,155,104,.5);
+  background:rgba(255,250,240,.5);
+  text-align:center
+}
+
+.time b{
+  font-family:"Cormorant Garamond";
+  font-size:44px;
+  color:var(--green);
+  display:block
+}
+
+.time span{
+  font-size:9px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  color:var(--brown)
+}
+
+.rsvp{max-width:620px;margin:auto}
+form{display:grid;gap:13px}
+
+input,select,textarea{
+  width:100%;
+  padding:14px;
+  border:1px solid rgba(115,88,70,.35);
+  background:rgba(255,255,255,.45);
+  font:13px Montserrat;
+  color:var(--ink);
+  outline:none
+}
+
+textarea{min-height:110px;resize:vertical}
+
+button.submit{
+  padding:15px;
+  border:0;
+  background:var(--wine);
+  color:white;
+  font:10px Montserrat;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  cursor:pointer
+}
+
+.account{
+  font-size:20px;
+  letter-spacing:2px;
+  color:var(--wine);
+  margin:12px
+}
+
+.copy{
+  padding:9px 15px;
+  background:transparent;
+  border:1px solid var(--wine);
+  color:var(--wine);
+  font-size:9px;
+  letter-spacing:1px;
+  cursor:pointer
+}
+
+.wa{
+  display:inline-block;
+  margin-top:18px;
+  padding:13px 22px;
+  background:var(--green);
+  color:white;
+  text-decoration:none;
+  font-size:10px;
+  letter-spacing:2px;
+  text-transform:uppercase
+}
+
+footer{
+  padding:65px 20px;
+  text-align:center;
+  background:#1d2d26;
+  color:var(--ivory)
+}
+
+footer h2{
+  font-size:52px;
+  color:#eee2cc;
+  margin:0
+}
+
+footer p{font-size:10px;letter-spacing:3px}
+
+.toast{
+  position:fixed;
+  bottom:75px;
+  left:50%;
+  transform:translateX(-50%);
+  background:var(--green);
+  color:white;
+  padding:12px 18px;
+  font-size:11px;
+  z-index:60;
+  opacity:0;
+  pointer-events:none;
+  transition:.3s
+}
+
+.toast.show{opacity:1}
+
+/* ============================
+   LUXURY DARK ENVELOPE OPENING
+============================ */
+
+.dark-opening{
+  position:fixed;
+  inset:0;
+  z-index:200;
+  overflow:hidden;
+  background:#070706;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  transition:1s cubic-bezier(.77,0,.18,1)
+}
+
+.dark-opening.hide{
+  opacity:0;
+  visibility:hidden;
+  transform:scale(1.04)
+}
+
+.fabric-bg{
+  position:absolute;
+  inset:0;
+  background:
+    radial-gradient(circle at 20% 30%,rgba(72,78,43,.28),transparent 25%),
+    radial-gradient(circle at 70% 60%,rgba(67,73,35,.2),transparent 30%),
+    linear-gradient(110deg,#030303 0%,#171812 12%,#050505 24%,#24271b 36%,#060606 50%,#1d2116 67%,#050505 82%,#11130d 100%)
+}
+
+.fabric-bg:before{
+  content:"";
+  position:absolute;
+  inset:-20%;
+  opacity:.65;
+  background:
+    repeating-radial-gradient(
+      ellipse at 20% 50%,
+      transparent 0 8%,
+      rgba(0,0,0,.5) 9% 11%,
+      transparent 12% 18%
+    );
+  transform:rotate(-8deg) scale(1.3)
+}
+
+.fabric-bg:after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:
+    linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(0,0,0,.65) 12%,
+      transparent 24%,
+      rgba(0,0,0,.5) 39%,
+      transparent 55%,
+      rgba(0,0,0,.7) 72%,
+      transparent 100%
+    )
+}
+
+.opening-content{
+  position:relative;
+  z-index:5;
+  width:100%;
+  height:100%;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+  color:white;
+  padding-top:12vh;
+  transition:.7s ease
+}
+
+.opening-names{
+  font-family:"Great Vibes",cursive;
+  font-size:clamp(58px,12vw,145px);
+  font-weight:400;
+  line-height:.9;
+  letter-spacing:1px;
+  color:#f8f5ef;
+  text-shadow:0 4px 20px rgba(0,0,0,.7);
+  margin:0
+}
+
+.opening-subtitle{
+  font-family:"Allura",cursive;
+  font-size:clamp(34px,6vw,62px);
+  margin-top:12px;
+  color:#f4f1ea;
+  text-shadow:0 4px 20px rgba(0,0,0,.8)
+}
+
+.envelope-wrap{
+  position:absolute;
+  z-index:10;
+  width:min(820px,88vw);
+  height:clamp(260px,38vw,440px);
+  bottom:-3vh;
+  cursor:pointer;
+  filter:drop-shadow(0 30px 30px rgba(0,0,0,.7));
+  transition:.7s cubic-bezier(.2,.8,.2,1)
+}
+
+.envelope-wrap:hover{transform:translateY(-10px)}
+
+.luxury-envelope{
+  position:absolute;
+  inset:0;
+  background:#4d1f29;
+  overflow:hidden;
+  border-radius:2px
+}
+
+.envelope-body{
+  position:absolute;
+  inset:0;
+  background:linear-gradient(135deg,#5b2631,#431821 55%,#37131b)
+}
+
+.envelope-left{
+  position:absolute;
+  width:75%;
+  height:130%;
+  background:#59232e;
+  left:-24%;
+  top:10%;
+  transform:rotate(34deg);
+  transform-origin:right center
+}
+
+.envelope-right{
+  position:absolute;
+  width:75%;
+  height:130%;
+  background:#421820;
+  right:-24%;
+  top:10%;
+  transform:rotate(-34deg);
+  transform-origin:left center
+}
+
+.envelope-flap{
+  position:absolute;
+  top:-1px;
+  left:0;
+  width:100%;
+  height:58%;
+  background:#55232d;
+  clip-path:polygon(0 0,100% 0,50% 100%);
+  transform-origin:top;
+  transition:1s cubic-bezier(.77,0,.18,1);
+  z-index:6;
+  box-shadow:0 10px 20px rgba(0,0,0,.25)
+}
+
+.envelope-seam{
+  position:absolute;
+  width:1px;
+  height:110%;
+  background:rgba(0,0,0,.2);
+  left:50%;
+  top:35%;
+  transform:rotate(40deg)
+}
+
+.dark-opening.opened .envelope-wrap{
+  transform:translateY(50vh) scale(.8);
+  opacity:0
+}
+
+.dark-opening.opened .envelope-flap{
+  transform:rotateX(180deg)
+}
+
+.dark-opening.opened .opening-content{
+  transform:translateY(-30px);
+  opacity:0
+}
+
+.envelope-flower{
+  position:absolute;
+  z-index:15;
+  font-size:70px;
+  filter:drop-shadow(0 8px 8px rgba(0,0,0,.45));
+  pointer-events:none
+}
+
+.flower-left{
+  left:-5%;
+  bottom:5%;
+  transform:rotate(-15deg)
+}
+
+.flower-right{
+  right:-5%;
+  top:-4%;
+  transform:rotate(10deg)
+}
+
+.envelope-branch{
+  position:absolute;
+  width:5px;
+  height:150px;
+  background:linear-gradient(#779255,#496039);
+  border-radius:20px;
+  z-index:14
+}
+
+.branch-left{
+  left:3%;
+  bottom:-20%;
+  transform:rotate(-3deg)
+}
+
+.branch-right{
+  right:5%;
+  bottom:-22%;
+  transform:rotate(4deg)
+}
+
+.tap-open{
+  position:absolute;
+  z-index:30;
+  bottom:18%;
+  color:#fff;
+  font-size:10px;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  padding:14px 22px;
+  border:1px solid rgba(255,255,255,.6);
+  background:rgba(0,0,0,.15);
+  backdrop-filter:blur(4px);
+  animation:pulseOpen 2s infinite;
+  cursor:pointer
+}
+
+@keyframes pulseOpen{
+  0%,100%{opacity:.7;transform:scale(1)}
+  50%{opacity:1;transform:scale(1.05)}
+}
+
+.opening-bottom-flowers{
+  position:absolute;
+  bottom:-20px;
+  left:0;
+  right:0;
+  height:150px;
+  z-index:12;
+  pointer-events:none;
+  display:flex;
+  justify-content:center;
+  align-items:flex-end;
+  gap:12px;
+  opacity:.9
+}
+
+.opening-bottom-flowers span{
+  font-size:clamp(35px,6vw,75px);
+  animation:flowerMove 5s ease-in-out infinite
+}
+
+.opening-bottom-flowers span:nth-child(2){animation-delay:.7s}
+.opening-bottom-flowers span:nth-child(3){animation-delay:1.4s}
+.opening-bottom-flowers span:nth-child(4){animation-delay:2s}
+
+@keyframes flowerMove{
+  0%,100%{transform:translateY(0) rotate(-5deg)}
+  50%{transform:translateY(-8px) rotate(5deg)}
+}
+
+@media(max-width:700px){
+  section{padding:70px 18px}
+  .event-grid,.gift,.parents{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr 1fr}
+  .gallery .photo:last-child{grid-column:span 2}
+  .countdown{grid-template-columns:repeat(2,1fr)}
+  .cover-card{padding:45px 18px}
+
+  .opening-content{padding-top:18vh}
+  .opening-names{font-size:72px}
+  .opening-subtitle{font-size:38px}
+  .envelope-wrap{
+    width:110vw;
+    height:330px;
+    bottom:2vh
+  }
+  .tap-open{bottom:20%}
+}
+</style>
+</head>
+
+<body class="lock">
+
+<div class="dark-opening" id="opening">
+  <div class="fabric-bg"></div>
+
+  <div class="opening-content">
+    <p class="opening-names">Arsya & Yudha</p>
+    <p class="opening-subtitle">to our wedding</p>
+    <button class="tap-open" type="button" onclick="openInvitation()">Open Invitation</button>
+  </div>
+
+  <div class="opening-bottom-flowers">
+    <span>🌿</span>
+    <span>🌸</span>
+    <span>🌿</span>
+    <span>🌺</span>
+  </div>
+
+  <div class="envelope-wrap" onclick="openInvitation()">
+    <div class="luxury-envelope">
+      <div class="envelope-body"></div>
+      <div class="envelope-left"></div>
+      <div class="envelope-right"></div>
+      <div class="envelope-seam"></div>
+      <div class="envelope-flap"></div>
+    </div>
+
+    <div class="envelope-flower flower-left">🤍<br>🌸</div>
+    <div class="envelope-flower flower-right">🌿<br>🤍🌸</div>
+    <div class="envelope-branch branch-left"></div>
+    <div class="envelope-branch branch-right"></div>
+  </div>
+</div>
+
+<div class="flower f1">✿</div>
+<div class="flower f2">❀</div>
+<div class="flower f3">✾</div>
+<div class="flower f4">✿</div>
+
+<section class="cover">
+  <div class="cover-card">
+    <div class="eyebrow">The Wedding Of</div>
+    <h1>Arsya <span class="amp">&</span> Yudha</h1>
+    <div class="cover-date">2026</div>
+    <a href="#couple" class="open-btn">Our Special Day</a>
+  </div>
+</section>
+
+<section id="couple">
+  <div class="wrap">
+    <div class="title">
+      <div class="small">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</div>
+      <h2>The Beginning</h2>
+    </div>
+
+    <p class="quote">
+      "And among His signs is that He created for you spouses from among yourselves so that you may find tranquility in them."
+    </p>
+
+    <p class="story">
+      Dengan memohon rahmat dan ridho Allah SWT, kami dengan penuh kebahagiaan mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu pada hari bahagia kami.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap couple">
+    <div class="couple-role">The Bride</div>
+    <h2 class="couple-name">Arsya Khania Putri</h2>
+    <p class="story">Putri dari Bapak [Nama Ayah]<br>& Ibu [Nama Ibu]</p>
+
+    <div style="margin:55px 0;font-size:35px;color:#b89b68;">&</div>
+
+    <div class="couple-role">The Groom</div>
+    <h2 class="couple-name">Yudha Trio Al Hadidd</h2>
+    <p class="story">Putra dari Bapak [Nama Ayah]<br>& Ibu [Nama Ibu]</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="title">
+      <div class="small">Counting Down</div>
+      <h2>Our Big Day</h2>
+    </div>
+
+    <div class="countdown">
+      <div class="time"><b id="days">00</b><span>Days</span></div>
+      <div class="time"><b id="hours">00</b><span>Hours</span></div>
+      <div class="time"><b id="minutes">00</b><span>Minutes</span></div>
+      <div class="time"><b id="seconds">00</b><span>Seconds</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="title">
+      <div class="small">Save The Date</div>
+      <h2>Wedding Day</h2>
+    </div>
+
+    <div class="event-grid">
+      <div class="event">
+        <div class="label">Holy Matrimony</div>
+        <h3>Akad Nikah</h3>
+        <p>
+          Sabtu<br>
+          <strong>[Tanggal Akad]</strong><br><br>
+          Pukul [Jam Akad] WIB<br><br>
+          [Nama Venue]<br>
+          Bandung, Jawa Barat
+        </p>
+      </div>
+
+      <div class="event">
+        <div class="label">Wedding Reception</div>
+        <h3>Celebration</h3>
+        <p>
+          Sabtu<br>
+          <strong>[Tanggal Resepsi]</strong><br><br>
+          Pukul [Jam Resepsi] WIB<br><br>
+          [Nama Venue]<br>
+          Bandung, Jawa Barat
+        </p>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:25px">
+      <a class="map-btn" href="#" target="_blank">Open Google Maps</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="title">
+      <div class="small">Our Memories</div>
+      <h2>Gallery</h2>
+    </div>
+
+    <div class="gallery">
+      <div class="photo">Tambahkan<br>assets/photo1.jpg</div>
+      <div class="photo">Tambahkan<br>assets/photo2.jpg</div>
+      <div class="photo">Tambahkan<br>assets/photo3.jpg</div>
+      <div class="photo">Tambahkan<br>assets/photo4.jpg</div>
+      <div class="photo">Tambahkan<br>assets/photo5.jpg</div>
+      <div class="photo">Tambahkan<br>assets/photo6.jpg</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="title">
+      <div class="small">Will You Attend?</div>
+      <h2>RSVP</h2>
+    </div>
+
+    <div class="rsvp">
+      <form id="rsvpForm">
+        <input type="text" id="guestName" placeholder="Nama Anda" required>
+
+        <select id="attendance" required>
+          <option value="">Konfirmasi Kehadiran</option>
+          <option value="Hadir">InsyaAllah, Saya Hadir</option>
+          <option value="Tidak Hadir">Maaf, Saya Belum Bisa Hadir</option>
+        </select>
+
+        <textarea id="message" placeholder="Tulis ucapan dan doa untuk kedua mempelai..."></textarea>
+
+        <button type="submit" class="submit">Kirim RSVP</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="title">
+      <div class="small">Wedding Gift</div>
+      <h2>Gift</h2>
+    </div>
+
+    <div class="gift">
+      <div class="bank">
+        <div class="small">Bank Transfer</div>
+        <h3>BCA</h3>
+        <p>a.n Arsya Khania Putri</p>
+        <div class="account">1234567890</div>
+        <button class="copy" type="button" onclick="copyAccount('1234567890')">Salin Nomor</button>
+      </div>
+
+      <div class="bank">
+        <div class="small">Bank Transfer</div>
+        <h3>BCA</h3>
+        <p>a.n Yudha Trio Al Hadidd</p>
+        <div class="account">1234567890</div>
+        <button class="copy" type="button" onclick="copyAccount('1234567890')">Salin Nomor</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap" style="text-align:center">
+    <div class="small">More Information</div>
+    <h2 class="serif">Share Your Happiness With Us</h2>
+
+    <a class="wa" href="https://wa.me/6281234567890" target="_blank" rel="noopener">
+      Contact Us via WhatsApp
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>THANK YOU FOR BEING PART OF OUR STORY</p>
+  <h2>Arsya & Yudha</h2>
+  <p>With Love</p>
+</footer>
+
+<button class="music" id="musicBtn" type="button" onclick="toggleMusic()">♪</button>
+
+<audio id="bgMusic" loop>
+  <source src="assets/music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="toast" id="toast">Nomor rekening berhasil disalin</div>
+
+<script>
+function openInvitation(){
+  const opening = document.getElementById("opening");
+
+  if(opening.classList.contains("opened")) return;
+
+  opening.classList.add("opened");
+  document.body.classList.remove("lock");
+
+  setTimeout(function(){
+    opening.classList.add("hide");
+  },900);
+
+  const music = document.getElementById("bgMusic");
+  music.play().catch(function(){});
+
+  document.getElementById("musicBtn").classList.add("spin");
+}
+
+function toggleMusic(){
+  const music = document.getElementById("bgMusic");
+  const button = document.getElementById("musicBtn");
+
+  if(music.paused){
+    music.play().catch(function(){});
+    button.classList.add("spin");
+  }else{
+    music.pause();
+    button.classList.remove("spin");
+  }
+}
+
+const params = new URLSearchParams(window.location.search);
+const guest = params.get("to");
+
+if(guest){
+  document.getElementById("guestName").value = guest;
+}
+
+const weddingDate = new Date("2026-12-31T08:00:00").getTime();
+
+function updateCountdown(){
+  const now = new Date().getTime();
+  const distance = weddingDate - now;
+
+  if(distance < 0){
+    ["days","hours","minutes","seconds"].forEach(function(id){
+      document.getElementById(id).innerHTML = "00";
+    });
+    return;
+  }
+
+  const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+  const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+  const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+  document.getElementById("days").innerHTML = String(days).padStart(2,"0");
+  document.getElementById("hours").innerHTML = String(hours).padStart(2,"0");
+  document.getElementById("minutes").innerHTML = String(minutes).padStart(2,"0");
+  document.getElementById("seconds").innerHTML = String(seconds).padStart(2,"0");
+}
+
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+function copyAccount(number){
+  navigator.clipboard.writeText(number).then(function(){
+    const toast = document.getElementById("toast");
+    toast.classList.add("show");
+
+    setTimeout(function(){
+      toast.classList.remove("show");
+    },2500);
+  });
+}
+
+document.getElementById("rsvpForm").addEventListener("submit",function(e){
+  e.preventDefault();
+
+  const name = document.getElementById("guestName").value;
+  const attendance = document.getElementById("attendance").value;
+  const message = document.getElementById("message").value;
+
+  const text =
+    "Halo Arsya & Yudha,\n\n" +
+    "Nama: " + name + "\n" +
+    "Konfirmasi: " + attendance + "\n\n" +
+    "Ucapan:\n" + message;
+
+  window.open(
+    "https://wa.me/6281234567890?text=" + encodeURIComponent(text),
+    "_blank"
+  );
+});
+</script>
+
+</body>
+</html>
